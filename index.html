@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Weather App</h1>
+            <p>Get The Current Weather of Any State</p>
+        </header>
+
+        <div class="search-section">
+            <input 
+                type="text" 
+                name="CityInput" 
+                id="cityInput" 
+                placeholder="Enter the city name (e.g., London, New York)" 
+                class="city">
+            <button id="searchbtn" class="search-btn">Search</button>
+        </div>
+
+        <p id="loading" class="loading-hidden">Loading weather data...</p>
+        <div id="error" class="error-hidden">
+        <p id="errorMessage" style="color: red;"></p>
+        </div>
+    <div id="weatherDisplay" class="weather-card weatherhidden">
+            <h2 id="cityName"></h2>
+            <div class="weather-info">
+                <div class="temperature">
+                    🌡️ <span id="temperature"></span>
+                </div>
+            <div class="description">
+                <p id="weatherDescription"></p>
+            </div>
+        </div>
+        <div class="weather-details">
+            <div class="detail-item">
+                <span class="label">Feels like:</span>
+                <span id="feelsLike"></span> 
+            </div>
+            <div class="detail-item">
+            <span class="label">Humidity:</span>
+            <span id="humidity"></span> 
+            </div>
+            <div class="detail-item">
+            <span class="label">Wind Speed:</span>
+            <span id="windSpeed"></span> 
+            </div>
+        </div>
+    </div>
+</div>
+    <script src="./script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
